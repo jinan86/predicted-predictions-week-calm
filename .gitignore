@@ -1,0 +1,6 @@
+bot_state.json
+bot_state.tmp
+*.env
+agent.env
+agent.local.json
+__pycache__/
